@@ -1,0 +1,17 @@
+{
+  "client_id": "https://securexg.github.io/marked-cli-auth/client.json",
+  "client_name": "Marked CLI",
+  "client_uri": "https://securexg.github.io/marked-cli-auth",
+  "redirect_uris": [
+    "http://127.0.0.1:18492/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email offline_access refs:read saves:write"
+}
