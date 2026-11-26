@@ -13,5 +13,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "openid profile email offline_access refs:read saves:write"
+  "scope": "refs:read saves:write"
 }
